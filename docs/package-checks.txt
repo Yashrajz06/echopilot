@@ -1,0 +1,28 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+APK archive alignment OK
+package: dev.echopilot.next
+uses-permission: name='android.permission.RECORD_AUDIO'
+permission: dev.echopilot.next.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='dev.echopilot.next.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'
+uses-permission: name='android.permission.ACCESS_NETWORK_STATE'
+83c46ddcd488d3a168b701936b590e052892cc0b2e30903df9a0cda84d1c28e5  app/build/outputs/apk/debug/app-debug.apk
+8b936c34c4aa1857425c016e5e304db87419129d3509835fd539ade5ddd4a133 hi-mr-ur.tzf
+fb134f63a53c22ce070ccaedd3a299b57ed546e71ab391579e418e8d0bd69ee6 answers.onnx
+78ab8bfdf294829dcc804ec9403283bb9ce4e69483ea59812c49ea5934b7ee69 en-ru-uk.tzf
+f6f4407b41e05e277e7f5cfd9b9ae957b1dfe763c6076a934734c0b448e09b31 silero_vad.onnx
+eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02 vocab.txt
+lib/x86_64/libpilot_asr.so present
+lib/x86_64/libonnxruntime.so present
+lib/x86_64/libonnxruntime4j_jni.so present
+x86_64 native speech binding OK
+lib/arm64-v8a/libpilot_asr.so present
+lib/arm64-v8a/libonnxruntime.so present
+lib/arm64-v8a/libonnxruntime4j_jni.so present
+arm64-v8a native speech binding OK

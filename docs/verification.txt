@@ -1,0 +1,88 @@
+EchoPilot 0.2.0  |  Android and speech verification
+30 December 2026, 23:05 IST
+
+Summary
+
+• 23 of 30 installed checks reported PASS on the Android 12 x86-64 emulator.
+• 58 of the original 104 local tests were rerun. All 58 passed.
+• 6 independent Linux speech checks passed using the x86-64 library from the APK.
+
+The Android run stopped reporting progress after the answer model returned Pune.
+The runner then calls the English decoder. More than 15 minutes elapsed without
+a result for that clip. The log contains neither a failure nor a final pass.
+All six installed speech checks and the final OCR check remain unconfirmed.
+The emulator uses software CPU emulation. This run provides no handset latency
+or live microphone measurements. No physical iQOO phone was connected.
+
+Installed Android log at the time of this report
+
+PASS sample board
+PASS no stale open
+PASS typed time query
+PASS save routine
+PASS fare change invalidates choice
+PASS run saved rule
+PASS summary
+PASS phone tab
+PASS study scene
+PASS back to board
+PASS reload persisted rule
+PASS forget routine
+PASS unsupported input
+PASS open details
+PASS screen reader
+PASS screen ranking
+PASS Hindi typed command
+PASS Marathi typed command
+PASS Urdu typed command
+PASS Russian typed command
+PASS Ukrainian typed command
+PASS screen rating
+PASS on-device answer model → Pune
+
+Independent speech verification on Linux
+
+The test used the APK's unmodified x86-64 libpilot_asr.so, both speech packs
+and Silero VAD. A Linux compatibility layer provided system library functions.
+File-backed Android context and asset adapters supplied the inputs to the app's
+Kotlin TinySpeech.transcribe method. The Kotlin command parser checked the
+actual returned text. The three synthetic clips and three one-second silent
+inputs passed twice, including a run pinned to a single CPU core.
+
+PASS  en  Open settings.  →  SETTINGS
+PASS  hi-Deva  सेटिंग्स खोलो।  →  SETTINGS
+PASS  mr-Deva  सर्वात स्वस्त,  →  Find(query=Query(before=1440, rank=1))
+PASS  ur  [silence]  →  UNKNOWN
+PASS  ru  [silence]  →  UNKNOWN
+PASS  uk  [silence]  →  UNKNOWN
+
+The Marathi result selects the lowest fare without a time cutoff. The sample
+uses a Hindi synthetic voice to approximate Marathi pronunciation. The silence
+checks cover decoder loading and blank output only. They do not establish spoken
+recognition in Urdu, Russian or Ukrainian. The Linux checks are separate from
+the 23 Android passes.
+
+App and runner identity
+
+The new runner routes each recording to its own language code. The original
+debug key was unavailable, so the two APKs share a fresh development signature.
+All 476 non-signature app entries matched the original, including all DEX files,
+models and native libraries. Use a clean test device if the original app is
+installed under a different signature.
+
+SHA-256
+18309b5ca974f8c871dfcf6a98aab61a40d3df0271ed368b109669c40de70728  EchoPilot-v0.2-Device.apk
+6a46ea0e4fc85177804074a75f8ba574c4c3c05a1db81092d186431cb5139152  EchoPilot-tests.apk
+b1d85a8d118b9c014dec9e3783f5890e8534de8152064d3b6060b9d6e1eea199  libpilot_asr.so (x86-64)
+
+Repeat on an unlocked Android 12+ test device with ADB
+
+Extract the kit and run the following commands from its top-level directory.
+
+cd EchoPilot
+./scripts/device-test.sh --packaged ../EchoPilot-v0.2-Device.apk
+
+The script verifies the two APKs and expects 30 individual checks followed by
+PASS: 30 device checks. Tests use prerecorded inputs and temporarily change the
+My bus preference. The test kit includes the Android Studio source, original
+local reports, component licenses, phone checks and a demo guide.

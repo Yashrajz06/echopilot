@@ -1,0 +1,17 @@
+PASS  All 476 app payload entries identical after development signing
+PASS  Unchanged code in classes.dex, classes3.dex, classes2.dex, classes4.dex
+PASS  Source and installed package match assets/hi-mr-ur.tzf
+PASS  Source and installed package match assets/answers.onnx
+PASS  Source and installed package match assets/en-ru-uk.tzf
+PASS  Source and installed package match assets/silero_vad.onnx
+PASS  Source and installed package match assets/vocab.txt
+PASS  Native library matches lib/arm64-v8a/libpilot_asr.so
+PASS  Native library matches lib/x86_64/libpilot_asr.so
+PASS  hi.f32 matches the source fixture (1.92 s)
+PASS  mr.f32 matches the source fixture (1.91 s)
+PASS  voice.f32 matches the source fixture (1.93 s)
+PASS  Test pair certificate SHA-256 e0c2cad43b99b22f7deb92fc0d5cf122268c3940fd5064176bbeb804bc8389b5
+PASS  Alignment and signature verified for EchoPilot-device.apk
+      APK SHA-256 18309b5ca974f8c871dfcf6a98aab61a40d3df0271ed368b109669c40de70728
+PASS  Alignment and signature verified for EchoPilot-tests.apk
+      APK SHA-256 6a46ea0e4fc85177804074a75f8ba574c4c3c05a1db81092d186431cb5139152

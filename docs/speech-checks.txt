@@ -1,0 +1,6 @@
+PASS en [{"text":"Open","start":0.28,"end":0.76},{"text":"settings.","start":0.76,"end":1.28}]
+PASS hi-Deva [{"text":"सेटिंग्स","start":0.32,"end":0.96},{"text":"खोलो।","start":0.96,"end":1.32}]
+PASS mr-Deva [{"text":"सर्वात","start":0.28,"end":0.88},{"text":"स्वस्त,","start":0.88,"end":1.24}]
+PASS ur (silence and decoder load)
+PASS ru (silence and decoder load)
+PASS uk (silence and decoder load)
