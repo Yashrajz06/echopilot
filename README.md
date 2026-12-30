@@ -1,5 +1,14 @@
 # EchoPilot
 
+<a href="https://raw.githubusercontent.com/Yashrajz06/echopilot/main/docs/film/EchoPilot-Film.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/film/cover.jpg">
+    <img src="docs/film/preview.webp" width="100%" alt="Watch the 48-second EchoPilot film about saved trip searches and Screen AI">
+  </picture>
+</a>
+
+**[Watch the film](https://raw.githubusercontent.com/Yashrajz06/echopilot/main/docs/film/EchoPilot-Film.mp4)** · 48 seconds · 1080p · English audio and captions · [Download MP4](https://github.com/Yashrajz06/echopilot/raw/refs/heads/main/docs/film/EchoPilot-Film.mp4?download=1)
+
 EchoPilot is an Android assistant that works offline. Ask a question about a screenshot, compare prices in pasted text or save a trip search that runs again when fares change. You can type every command in the demo without granting microphone or accessibility access.
 
 [Demo walkthrough](docs/DEMO.md) · [Architecture](docs/Architecture-v0.2.md) · [Build and test](docs/BUILD.md) · [Verification](docs/TEST-REPORT.md) · [Component credits](docs/THIRD-PARTY.md)
