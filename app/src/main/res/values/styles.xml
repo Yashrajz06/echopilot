@@ -1,0 +1,18 @@
+<resources>
+    <string name="running_routine">Routine • %1$s</string>
+    <string name="on_device">ON DEVICE</string>
+    <string name="fares_updated">FARES UPDATED</string>
+    <string name="service_description">Optional five-minute remote. Choose an app in EchoPilot, then tap Pilot to read its visible labels and ask questions locally. The helper can scroll, go back, open supported controls and fill an empty field after confirmation. Screen text stays in memory. Disable here to remove access.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F5F6FA</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#4E43CC</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:statusBarColor">#F5F6FA</item>
+        <item name="android:navigationBarColor">#F5F6FA</item>
+    </style>
+    <style name="PanelTheme" parent="android:style/Theme.Material.Light.Dialog.NoActionBar">
+        <item name="android:colorAccent">#4E43CC</item>
+    </style>
+</resources>
