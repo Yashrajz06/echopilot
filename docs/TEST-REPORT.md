@@ -33,7 +33,7 @@ See the [Gradle HTML report](gradle-tests/index.html) for all results and the [r
 
 ## Installed-app test
 
-The current runner has 30 checks. To verify a run, look for 30 individual passes followed by `PASS: 30 device checks`. The [recorded run](verification.txt) reached 23 of 30 checks. The six speech checks passed separately on Linux. Installed speech and OCR remain unconfirmed. The archived Gradle results above cover local tests only.
+The current runner has 30 checks. To verify a run, look for 30 individual passes followed by `PASS: 30 device checks`. The [updated Android log](device-progress.txt) reached 24 of 30 passes, including English speech. The [earlier snapshot](verification.txt) records the first 23 and the six independent Linux speech checks. Five installed speech checks and OCR remain unconfirmed. The archived Gradle results above cover local tests only.
 
 ### What changed
 

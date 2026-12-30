@@ -1,0 +1,24 @@
+PASS sample board
+PASS no stale open
+PASS typed time query
+PASS save routine
+PASS fare change invalidates choice
+PASS run saved rule
+PASS summary
+PASS phone tab
+PASS study scene
+PASS back to board
+PASS reload persisted rule
+PASS forget routine
+PASS unsupported input
+PASS open details
+PASS screen reader
+PASS screen ranking
+PASS Hindi typed command
+PASS Marathi typed command
+PASS Urdu typed command
+PASS Russian typed command
+PASS Ukrainian typed command
+PASS screen rating
+PASS on-device answer model → Pune
+PASS TinyASR en → Open settings. → SETTINGS

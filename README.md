@@ -52,7 +52,7 @@ The app has no Internet permission. Microphone access is optional. Android acces
 ./scripts/device-test.sh --built
 ```
 
-The original suite recorded 104 local passes, including three optional Linux speech tests. A later run repeated 58 core tests successfully. The Android 12 emulator reported **23 of 30** checks before speech processing stalled. All six separate Linux decoder checks passed, including three silence tests. Installed speech, OCR and physical iQOO operation remain unverified. See the [test report](docs/TEST-REPORT.md) for evidence.
+The original suite recorded 104 local passes, including three optional Linux speech tests. A later run repeated 58 core tests successfully. The Android 12 emulator reported **24 of 30** passes, including English speech. All six separate Linux decoder checks passed, including three silence tests. Remaining installed speech checks, OCR and physical iQOO operation remain unverified. See the [test report](docs/TEST-REPORT.md) for evidence.
 
 ## Development
 
